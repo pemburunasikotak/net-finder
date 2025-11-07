@@ -1,0 +1,7 @@
+flowchart TD
+    A[Mulai] --> B[Inisialisasi GPS]
+    B --> C[Ambil Koordinat (Latitude, Longitude) menggunakan react-native-geolocation-service]
+    C --> D[Penandaan Lokasi di Maps Picker]
+    D --> E[Simpan Lokasi ke Database SQLite (Offline)]
+    E --> F[Tampilkan Marker Lokasi di Peta]
+    F --> G[Selesai]
